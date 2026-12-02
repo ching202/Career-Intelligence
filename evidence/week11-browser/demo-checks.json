@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-12-02T21:08:47.831Z",
+  "method": "AI-assisted actual browser demonstration from a fresh source folder and newly installed virtual environment; not a student rehearsal or student work hours",
+  "checks": [
+    {
+      "step": "Sample startup",
+      "result": "300 records, $122,500 median, 87.3% salary coverage"
+    },
+    {
+      "step": "Upload analytics_cases.csv through file chooser",
+      "result": "7 records, $100,000 median, 71.4% salary coverage"
+    },
+    {
+      "step": "Seattle and Remote",
+      "result": "2 records, $90,000 median, 50.0% salary coverage, 100.0% remote"
+    },
+    {
+      "step": "Explore data",
+      "result": "ANNUAL and MISSING displayed with usable versus missing pay"
+    },
+    {
+      "step": "Download current view",
+      "result": "Browser ZIP download completed; contents checked separately"
+    },
+    {
+      "step": "Reset filters",
+      "result": "All 7 fixture jobs restored and selections cleared"
+    },
+    {
+      "step": "Return to Sample data",
+      "result": "All 300 sample jobs restored"
+    }
+  ],
+  "screenshots": [
+    "sample-start.jpg",
+    "filtered-demo.jpg"
+  ]
+}

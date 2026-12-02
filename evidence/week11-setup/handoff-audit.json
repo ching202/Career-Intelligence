@@ -1,0 +1,254 @@
+{
+  "result": "All tested source hashes match and updated local documentation links resolve",
+  "verified_source_hashes": 30,
+  "local_links": [
+    {
+      "document": "README.md",
+      "target": "evidence/README.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/TEST_PLAN.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/DATA_DICTIONARY.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/METHODOLOGY.md"
+    },
+    {
+      "document": "README.md",
+      "target": "data/README.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/WEEK8_ANALYTICS.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/WEEK9_DASHBOARD.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/WEEK10_VERIFICATION.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/WEEK11_HANDOFF.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/GITHUB_SETUP.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/DEMO_GUIDE.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/RELEASE_CHECKLIST.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/MILESTONES.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/weekly_updates/README.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/PUBLICATION.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/GITHUB_SETUP.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ARCHITECTURE.md"
+    },
+    {
+      "document": "README.md",
+      "target": "CONTRIBUTING.md"
+    },
+    {
+      "document": "README.md",
+      "target": "LICENSE"
+    },
+    {
+      "document": "docs/GITHUB_SETUP.md",
+      "target": "PUBLICATION.md"
+    },
+    {
+      "document": "docs/GITHUB_SETUP.md",
+      "target": "../CONTRIBUTING.md"
+    },
+    {
+      "document": "docs/RELEASE_CHECKLIST.md",
+      "target": "GITHUB_SETUP.md"
+    },
+    {
+      "document": "docs/RELEASE_CHECKLIST.md",
+      "target": "DEMO_GUIDE.md"
+    },
+    {
+      "document": "docs/RELEASE_CHECKLIST.md",
+      "target": "WEEK11_HANDOFF.md"
+    },
+    {
+      "document": "docs/DEMO_GUIDE.md",
+      "target": "GITHUB_SETUP.md"
+    },
+    {
+      "document": "docs/PUBLICATION.md",
+      "target": "WEEK7_VALIDATION.md"
+    },
+    {
+      "document": "docs/PUBLICATION.md",
+      "target": "WEEK11_HANDOFF.md"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_data.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_data.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_data.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_analytics.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_data.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_analytics.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_analytics.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_analytics.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_analytics.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_app.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_sample_generator.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_csv_reliability.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_csv_reliability.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../tests/test_release_package.py"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../evidence/README.md"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "../evidence/verification/"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "WEEK9_DASHBOARD.md"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "WEEK10_VERIFICATION.md"
+    },
+    {
+      "document": "docs/TEST_PLAN.md",
+      "target": "WEEK11_HANDOFF.md"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "GITHUB_SETUP.md"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "PUBLICATION.md"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "RELEASE_CHECKLIST.md"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "TEST_PLAN.md"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "DEMO_GUIDE.md"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../scripts/package_project.py"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../tests/test_release_package.py"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-setup/setup.json"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-setup/install-dependencies.txt"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-verification/pytest.txt"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-verification/verification.json"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-browser/demo-checks.json"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-browser/sample-start.jpg"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-browser/filtered-demo.jpg"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-browser/downloaded_view.zip"
+    },
+    {
+      "document": "docs/WEEK11_HANDOFF.md",
+      "target": "../evidence/week11-browser/download-check.json"
+    }
+  ]
+}

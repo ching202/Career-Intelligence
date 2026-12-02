@@ -1,51 +1,29 @@
-# Publish Career-Intelligence to GitHub
+# Get the published Career Intelligence project
 
-Authenticated GitHub access was not available during this build. No hosted repository, push, pull request, or GitHub Actions run is claimed. The supplied source is ready to publish as **Career-Intelligence**.
+Source is available at [ching202/Career-Intelligence](https://github.com/ching202/Career-Intelligence). The Week 11 handoff is on `week11-release`; use that branch to include the later milestones while their pull requests are under review.
 
-## Preserve the actual history (recommended)
+## Clone for development
 
-The release ZIP includes `Career-Intelligence.bundle`, a portable Git bundle containing the real local commits made during this build. It preserves the recorded author and timestamps without including machine credentials or environment files.
-
-1. Install Git if needed. Extract the ZIP and open PowerShell in the extracted folder.
-2. Restore the bundle into a **new sibling folder**:
+With Git installed, open PowerShell in your chosen parent directory:
 
 ```powershell
-git clone Career-Intelligence.bundle ..\Career-Intelligence-Git
-cd ..\Career-Intelligence-Git
-git remote remove origin
-git log --oneline
+git clone --branch week11-release https://github.com/ching202/Career-Intelligence.git
+cd Career-Intelligence
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-3. On GitHub, create an empty repository named `Career-Intelligence`. Choose visibility yourself. Do not initialize it with a README, license, or gitignore because these files already exist.
-4. Copy the new repository's HTTPS address. Replace the placeholder below with that exact address, then push:
+Open [http://localhost:8501](http://localhost:8501). The published source is a local application, not a hosted dashboard. The first dependency installation requires internet access. Existing virtual environments should be recreated on a new computer rather than copied.
 
-```powershell
-git remote add origin YOUR-ACTUAL-REPOSITORY-HTTPS-URL
-git push -u origin main
-```
+## Use the release ZIP
 
-Complete your normal GitHub authentication when Git prompts. Never place access tokens in source code, screenshots, or documentation. The Git bundle itself is a release artifact, so it does not appear inside a clone restored from that bundle.
+Extract the ZIP, enter its `Career-Intelligence` folder, and run the three Python commands above. Git is not required to run the app. Git is required to run the release-packager tests or create a new committed-snapshot ZIP. Install only `requirements.txt` if you only need to use the app; `requirements-dev.txt` adds verification tools.
 
-## Publish without restoring the bundle
+The generated ZIP has a top-level `RELEASE.json` containing the source commit and per-file SHA-256 hashes. It contains source and evidence, including saved ZIP downloads, but not the repository's `.git` directory or development environment. It does not contain a Git history bundle. Clone GitHub to obtain the hosted history.
 
-Use this option only if you prefer a new history. Open the extracted source folder, then run:
+## Review and contribute
 
-```powershell
-git init -b main
-git add .
-git commit -m "Add Career Intelligence practicum project"
-```
+Read [PUBLICATION.md](PUBLICATION.md) for the milestone commit/PR links and original history provenance. Use the PR's **Files changed** tab to inspect a milestone; source permalinks identify an exact commit. GitHub Actions results belong to the specific commit they checked.
 
-Then add the actual remote and push as above. This creates a new current-date commit; it does not recreate the original history. Configure your own name and email for your commits if Git requests them. Do not rewrite the original assistant commits as student work.
-
-Uploading source files through GitHub's web interface is another option, but upload the extracted files, not just the ZIP. Confirm hidden configuration directories such as `.github` and `.streamlit` are present. Git upload is preferable for preserving all files and history.
-
-## After publication
-
-- Confirm `README.md`, `app.py`, `data/sample_jobs.csv`, and `tests/` are visible at the repository root.
-- Confirm `.venv`, personal CSVs, and secrets are absent.
-- Review the actual Actions result if you enable CI. Local tests work without GitHub Actions; do not enable paid usage for this project.
-- Add the real repository, commit, issue, and test-run URLs to practicum reports only after they exist.
-- For source-file evidence, GitHub's **Copy permalink** gives a commit-specific link.
-
-Official reference: [Creating a new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+Create a new branch for changes, follow [CONTRIBUTING.md](../CONTRIBUTING.md), run the affected tests, and publish a pull request. Commit local changes before running the release packager; it deliberately exports the selected committed snapshot.
