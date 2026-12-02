@@ -1,3 +1,5 @@
 # Keep generated sample bytes reproducible across Windows and Unix checkouts.
 * text=auto eol=lf
 *.bat text eol=crlf
+# Preserve the exact record separators used by the CSV compatibility evidence.
+evidence/week10-*/*.csv -text

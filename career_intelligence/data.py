@@ -79,7 +79,9 @@ def load_csv(source: Path | bytes) -> Dataset:
         raise DataValidationError("The CSV contains binary/null characters.")
     try:
         # Check headers before pandas can silently rename duplicate columns.
-        reader = csv.reader(io.StringIO(text), strict=True)
+        # Universal newline recognition without translating quoted field contents.
+        # Default StringIO handling rejects otherwise valid CR-separated records.
+        reader = csv.reader(io.StringIO(text, newline=""), strict=True)
         header = next(reader)
         header = [name.strip().lower() for name in header]
         if len(header) != len(set(header)):
@@ -93,7 +95,7 @@ def load_csv(source: Path | bytes) -> Dataset:
                 raise DataValidationError("CSV exceeds the 50,000-row limit.")
             if len(row) != len(header):
                 raise DataValidationError(f"CSV record {row_number} has {len(row)} fields; expected {len(header)}.")
-        frame = pd.read_csv(io.StringIO(text), dtype=str, keep_default_na=False)
+        frame = pd.read_csv(io.StringIO(text, newline=""), dtype=str, keep_default_na=False)
         frame.columns = header
     except (StopIteration, pd.errors.EmptyDataError) as exc:
         raise DataValidationError("The CSV is empty. Include a header and at least one job.") from exc

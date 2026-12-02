@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-02T20:52:03.042178+00:00",
+  "method": "Reload actual browser-downloaded CSV and compare every cleaned field with the uploaded fixture",
+  "source_sha256": "753d0a00bdcaf5e33bba58ce678202a4fb57bf35160c29f14bdbf04c208b92f8",
+  "download_sha256": "0b138c91abf7d3358d5ee5e96fd58ba3695043038d9b6eadf14508b2746e464a",
+  "result": "All cleaned fields equal; quotes, Unicode, embedded newline, salary calculations, and provenance preserved",
+  "job_ids": [
+    "CSV-1",
+    "CSV-2"
+  ],
+  "median_salary": 90000.0,
+  "salary_coverage": 50.0
+}

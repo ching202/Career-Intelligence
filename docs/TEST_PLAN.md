@@ -22,6 +22,8 @@ python scripts/verify.py
 | Export | Valid CSV, provenance, empty exports, formula-prefix escaping | [test_analytics.py](../tests/test_analytics.py) |
 | App interactions | Startup, sample notice, filtering, reset, upload mode and processing, invalid/empty/no-salary views | [test_app.py](../tests/test_app.py) |
 | Reproduction | Generator reproduces sample bytes | [test_sample_generator.py](../tests/test_sample_generator.py) |
+| CSV compatibility | LF/CRLF/CR separators, quoted multiline cells, Unicode, BOM, logical record numbers, exact limits | [test_csv_reliability.py](../tests/test_csv_reliability.py) |
+| Upload recovery | Invalid input removes stale results; valid replacement and sample mode recover | [test_csv_reliability.py](../tests/test_csv_reliability.py) |
 
 Upload AppTest cases mock only the file-uploader return value, then execute the actual parsing, analytics, and rendering code. They do not operate an operating-system file picker. AppTest also does not verify Plotly pixels, download delivery through a real browser, layout on iPhone, or Windows batch execution.
 
@@ -47,4 +49,6 @@ Leave these unchecked until actually performed. Add real dates and screenshots i
 
 See [evidence/README.md](../evidence/README.md) and the raw files under [evidence/verification/](../evidence/verification/). Coverage measures the application and `career_intelligence` package; it does not establish correctness of all possible inputs or cover launcher/platform behavior.
 
-The included GitHub Actions workflow targets Python 3.11, 3.12, and 3.13 on Ubuntu. Those remote matrix jobs are configuration, not evidence of completed runs. The recorded build checks were performed on Python 3.12 in Linux.
+The original recorded build ran on Python 3.12 in Linux. Subsequent checks are documented separately: [Week 9](WEEK9_DASHBOARD.md) includes Windows tests and browser checks; its [GitHub Actions run](https://github.com/ching202/Career-Intelligence/actions/runs/45538296866) passed on Python 3.11–3.13 on Ubuntu.
+
+The [Week 10 verification report](WEEK10_VERIFICATION.md) records the December 2, 2026 Windows run (129 passing tests), a CSV newline bug reproduced before fixing it, and actual browser error/recovery/download checks. These were performed with AI assistance; the student-specific manual checklist above remains distinct. New PRs must be assessed against their own current Actions results.
