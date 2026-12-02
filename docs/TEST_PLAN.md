@@ -24,6 +24,7 @@ python scripts/verify.py
 | Reproduction | Generator reproduces sample bytes | [test_sample_generator.py](../tests/test_sample_generator.py) |
 | CSV compatibility | LF/CRLF/CR separators, quoted multiline cells, Unicode, BOM, logical record numbers, exact limits | [test_csv_reliability.py](../tests/test_csv_reliability.py) |
 | Upload recovery | Invalid input removes stale results; valid replacement and sample mode recover | [test_csv_reliability.py](../tests/test_csv_reliability.py) |
+| Release packaging | Committed snapshot, retained ZIP evidence/configuration, content hashes, explicit revisions, overwrite/error handling | [test_release_package.py](../tests/test_release_package.py) |
 
 Upload AppTest cases mock only the file-uploader return value, then execute the actual parsing, analytics, and rendering code. They do not operate an operating-system file picker. AppTest also does not verify Plotly pixels, download delivery through a real browser, layout on iPhone, or Windows batch execution.
 
@@ -52,3 +53,5 @@ See [evidence/README.md](../evidence/README.md) and the raw files under [evidenc
 The original recorded build ran on Python 3.12 in Linux. Subsequent checks are documented separately: [Week 9](WEEK9_DASHBOARD.md) includes Windows tests and browser checks; its [GitHub Actions run](https://github.com/ching202/Career-Intelligence/actions/runs/45538296866) passed on Python 3.11–3.13 on Ubuntu.
 
 The [Week 10 verification report](WEEK10_VERIFICATION.md) records the December 2, 2026 Windows run (129 passing tests), a CSV newline bug reproduced before fixing it, and actual browser error/recovery/download checks. These were performed with AI assistance; the student-specific manual checklist above remains distinct. New PRs must be assessed against their own current Actions results.
+
+The [Week 11 handoff report](WEEK11_HANDOFF.md) records fresh-folder setup, the final demonstration, and five additional packaging tests using isolated Git repositories. The reported coverage percentage measures `app.py` and `career_intelligence`; the release script has separate behavioral tests and is not included in that percentage. Running the full suite now requires Git as well as the Python development dependencies.

@@ -29,7 +29,7 @@ py -3.12 -m venv .venv
 
 Open [http://localhost:8501](http://localhost:8501) if a browser does not open automatically. Leave the terminal open while using the app; press **Ctrl+C** to stop it.
 
-Alternatively, double-click `START_WINDOWS.bat` after installing Python 3.12. It creates a local environment, installs the runtime dependencies if needed, and launches the app. The launcher is provided for convenience; it has not been executed on Windows in this build session.
+Alternatively, double-click `START_WINDOWS.bat` after installing Python 3.12. It creates a local environment, installs the runtime dependencies if needed, and launches the app. The launcher is provided for convenience; the Week 11 handoff verifies the explicit Python commands rather than batch execution.
 
 No PowerShell activation or execution-policy change is required. The first install needs internet access; the bundled data and dashboard then work offline. A normal laptop is sufficient; no GPU is used. A phone can download/review the project, but a desktop or laptop is needed for this local setup.
 
@@ -94,13 +94,15 @@ The [Week 9 dashboard report](docs/WEEK9_DASHBOARD.md) documents the view-downlo
 
 The [Week 10 verification report](docs/WEEK10_VERIFICATION.md) documents a reproduced CSV newline bug, its fix, import/recovery regressions, and fresh verification evidence.
 
+The [Week 11 handoff report](docs/WEEK11_HANDOFF.md), [setup guide](docs/GITHUB_SETUP.md), and [repeatable demo](docs/DEMO_GUIDE.md) support the final source package. [Release instructions](docs/RELEASE_CHECKLIST.md) explain its committed snapshot and per-file hashes. Git is needed for release packaging and its tests; the dashboard itself only needs Python dependencies.
+
 [The six-milestone plan](docs/MILESTONES.md) maps work to Weeks 6–11. These are organizational milestones, **not a claim that development happened over six weeks**. The initial implementation was prepared with an AI assistant in the recorded build session. Student dates, hours, personal contributions, reflections, and submission status remain blank until actually completed.
 
 Use [weekly update templates](docs/weekly_updates/README.md) to record the work you personally do. Report assistance according to course requirements. Do not convert automated execution time into student work hours or backdate commits.
 
 ## GitHub and development
 
-Source is published at [ching202/Career-Intelligence](https://github.com/ching202/Career-Intelligence). The main branch contains the initial dashboard; the [Week 7 branch](https://github.com/ching202/Career-Intelligence/tree/week7-data-validation) adds validation evidence and a line-ending fix. See [PUBLICATION.md](docs/PUBLICATION.md) for dates and Git-history provenance. [GITHUB_SETUP.md](docs/GITHUB_SETUP.md) preserves the original package's publishing instructions. Never upload the ZIP as the only repository file; GitHub should show `app.py`, `README.md`, `data/`, and the other project files at the top level.
+Source is published at [ching202/Career-Intelligence](https://github.com/ching202/Career-Intelligence). Use the [Week 11 handoff branch](https://github.com/ching202/Career-Intelligence/tree/week11-release) to obtain all milestones while their pull requests are under review. See [PUBLICATION.md](docs/PUBLICATION.md) for dates and Git-history provenance, and [GITHUB_SETUP.md](docs/GITHUB_SETUP.md) for current clone and ZIP instructions. The ZIP is an additional handoff artifact; source remains browsable on GitHub.
 
 Use small, meaningful commits for future changes, run the affected tests, and add evidence when a feature is verified. See [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 

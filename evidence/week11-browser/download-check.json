@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-02T21:09:57.764339+00:00",
+  "method": "Inspect actual browser-downloaded ZIP after fresh-folder demonstration",
+  "download_sha256": "b0cbd38cea0fb78d02e8ba8b735c89c1fef02e7fc0ef8dd93a463b88a92e6d88",
+  "entries": [
+    "filtered_jobs.csv",
+    "language_demand.csv",
+    "location_summary.csv",
+    "view_summary.json"
+  ],
+  "job_ids": [
+    "ANNUAL",
+    "MISSING"
+  ],
+  "summary": {
+    "jobs": 2,
+    "median_salary": 90000.0,
+    "salary_count": 1,
+    "salary_coverage": 50.0,
+    "remote_share": 100.0,
+    "locations": 1
+  },
+  "result": "ZIP integrity, expected files, filtered records, source hash, filters, and displayed metrics match"
+}
