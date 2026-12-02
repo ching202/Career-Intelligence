@@ -1,0 +1,59 @@
+{
+  "recorded_at_utc": "2026-12-02T20:48:00.018335+00:00",
+  "execution": "AI-assisted programmatic verification; not browser checks or student hours",
+  "loader_sha256": "30a2b3bd9201ce97909db3e24d5729af03c81c81f7d0ebafc5db741d239811da",
+  "cases": [
+    {
+      "input": "lf.csv",
+      "sha256": "75eef9bb41e60edf423dbe968b51ebdd293cc82ce778686a8723fcb293e7f1fa",
+      "expected": "accepted",
+      "outcome": "accepted",
+      "jobs": 2,
+      "titles": [
+        "Developer, \"Platform\"",
+        "Backend\nDeveloper"
+      ],
+      "median_salary": 90000.0,
+      "salary_coverage": 50.0,
+      "source_records": [
+        2,
+        3
+      ],
+      "matched_expectation": true
+    },
+    {
+      "input": "crlf.csv",
+      "sha256": "df6fe1dc52969ce3e57079f0b97565c88f579b1e33e74ae0c38acecafaa5501d",
+      "expected": "accepted",
+      "outcome": "accepted",
+      "jobs": 2,
+      "titles": [
+        "Developer, \"Platform\"",
+        "Backend\nDeveloper"
+      ],
+      "median_salary": 90000.0,
+      "salary_coverage": 50.0,
+      "source_records": [
+        2,
+        3
+      ],
+      "matched_expectation": true
+    },
+    {
+      "input": "cr.csv",
+      "sha256": "753d0a00bdcaf5e33bba58ce678202a4fb57bf35160c29f14bdbf04c208b92f8",
+      "expected": "accepted",
+      "outcome": "rejected",
+      "error": "The CSV is malformed. Check delimiters and quotation marks.",
+      "matched_expectation": false
+    },
+    {
+      "input": "malformed.csv",
+      "sha256": "056223a4e97a55690fe731974028176638e84c22d9a52141f1ca53058afc2d32",
+      "expected": "rejected",
+      "outcome": "rejected",
+      "error": "The CSV is malformed. Check delimiters and quotation marks.",
+      "matched_expectation": true
+    }
+  ]
+}

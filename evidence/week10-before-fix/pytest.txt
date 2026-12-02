@@ -1,0 +1,101 @@
+..F..F...........F                                                       [100%]
+================================== FAILURES ===================================
+______ test_record_separators_preserve_quotes_unicode_and_literal_na[CR] ______
+career_intelligence\data.py:83: in load_csv
+    header = next(reader)
+             ^^^^^^^^^^^^
+E   _csv.Error: new-line character seen in unquoted field - do you need to open the file with newline=''?
+
+The above exception was the direct cause of the following exception:
+tests\test_csv_reliability.py:29: in test_record_separators_preserve_quotes_unicode_and_literal_na
+    result = load_csv(encode([expected], newline))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+career_intelligence\data.py:101: in load_csv
+    raise DataValidationError("The CSV is malformed. Check delimiters and quotation marks.") from exc
+E   career_intelligence.data.DataValidationError: The CSV is malformed. Check delimiters and quotation marks.
+______ test_multiline_fields_preserve_text_and_logical_audit_records[CR] ______
+career_intelligence\data.py:83: in load_csv
+    header = next(reader)
+             ^^^^^^^^^^^^
+E   _csv.Error: new-line character seen in unquoted field - do you need to open the file with newline=''?
+
+The above exception was the direct cause of the following exception:
+tests\test_csv_reliability.py:40: in test_multiline_fields_preserve_text_and_logical_audit_records
+    result = load_csv(encode([first, dict(row, title="Duplicate"), dict(row, job_id="B", title="")], newline))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+career_intelligence\data.py:101: in load_csv
+    raise DataValidationError("The CSV is malformed. Check delimiters and quotation marks.") from exc
+E   career_intelligence.data.DataValidationError: The CSV is malformed. Check delimiters and quotation marks.
+________________ test_carriage_return_upload_renders_dashboard ________________
+tests\test_csv_reliability.py:123: in test_carriage_return_upload_renders_dashboard
+    assert not app.exception and not app.error
+E   AssertionError: assert (not ElementList() and not ElementList(_list=[Error()]))
+E    +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\Ching\\Documents\\Codex\\2026-11-10\\weekly-practicum-developer-update-week-5\\w...: Caption(is_caption=True)\n            }\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).exception
+E    +  and   ElementList(_list=[Error()]) = AppTest(\n    _script_path='C:\\Users\\Ching\\Documents\\Codex\\2026-11-10\\weekly-practicum-developer-update-week-5\\w...: Caption(is_caption=True)\n            }\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).error
+---------------------------- Captured stderr call -----------------------------
+2026-12-02 15:48:17.510 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-02 15:48:17.569 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.595 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.605 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.638 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.663 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.664 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.691 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.692 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.704 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.704 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.720 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-02 15:48:17.739 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+=========================== short test summary info ===========================
+FAILED tests/test_csv_reliability.py::test_record_separators_preserve_quotes_unicode_and_literal_na[CR]
+FAILED tests/test_csv_reliability.py::test_multiline_fields_preserve_text_and_logical_audit_records[CR]
+FAILED tests/test_csv_reliability.py::test_carriage_return_upload_renders_dashboard
+3 failed, 15 passed in 6.32s

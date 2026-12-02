@@ -60,7 +60,7 @@ python3.12 -m venv .venv
 
 On macOS/Linux, substitute `.venv/bin/python`. `verify.py` saves actual console output, JUnit results, coverage, package versions, timestamps, and file hashes under `evidence/local-runs/`. It exits unsuccessfully if any check fails and never overwrites an existing evidence directory.
 
-The initial verification result and its limits are in [evidence/README.md](evidence/README.md). The [Week 7 validation report](docs/WEEK7_VALIDATION.md) records the subsequent Windows verification, validation examples, and source publication. Automated checks use real Streamlit `AppTest` executions. Visual browser inspection and the Windows batch launcher remain separate manual checks in [TEST_PLAN.md](docs/TEST_PLAN.md). A GitHub Actions workflow is included; a remote CI run is not claimed.
+The initial verification result and its limits are in [evidence/README.md](evidence/README.md). Subsequent reports record actual Windows tests, browser checks, and source publication. Automated checks use real Streamlit `AppTest` executions; file-picker operation and visual rendering require separate browser checks. See [TEST_PLAN.md](docs/TEST_PLAN.md) for this distinction and remaining manual checks. The [Week 9 GitHub Actions run](https://github.com/ching202/Career-Intelligence/actions/runs/45538296866) passed on Python 3.11–3.13; each new pull request has its own checks.
 
 ## Data and calculations
 
@@ -91,6 +91,8 @@ See the [data dictionary](docs/DATA_DICTIONARY.md), [methodology](docs/METHODOLO
 The [Week 8 analytics report](docs/WEEK8_ANALYTICS.md) documents the grouped salary-coverage improvement and a seven-job synthetic example for salary annualization, exact skill counting, and filtered denominators.
 
 The [Week 9 dashboard report](docs/WEEK9_DASHBOARD.md) documents the view-download feature, state transitions, and actual verification evidence.
+
+The [Week 10 verification report](docs/WEEK10_VERIFICATION.md) documents a reproduced CSV newline bug, its fix, import/recovery regressions, and fresh verification evidence.
 
 [The six-milestone plan](docs/MILESTONES.md) maps work to Weeks 6–11. These are organizational milestones, **not a claim that development happened over six weeks**. The initial implementation was prepared with an AI assistant in the recorded build session. Student dates, hours, personal contributions, reflections, and submission status remain blank until actually completed.
 

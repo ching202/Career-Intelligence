@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-02T20:50:46.482Z",
+  "method": "AI-assisted actual in-app browser checks on local Streamlit; not student hours",
+  "checks": [
+    {
+      "scenario": "Initial sample",
+      "observed": "300 job records"
+    },
+    {
+      "scenario": "Actual malformed.csv upload through file chooser",
+      "observed": "Readable malformed-CSV error; no prior metrics or charts displayed"
+    },
+    {
+      "scenario": "Replace with CR-separated cr.csv through file chooser",
+      "observed": "Recovered without restarting; 2 jobs, $90,000 median, 50.0% salary coverage"
+    },
+    {
+      "scenario": "Explore data",
+      "observed": "CSV-1 and CSV-2 displayed; quoted title, Café 東京, and embedded title newline preserved"
+    },
+    {
+      "scenario": "Download filtered jobs",
+      "observed": "Actual CSV download completed; content inspection recorded separately"
+    },
+    {
+      "scenario": "Return to Sample data",
+      "observed": "300 job records restored"
+    }
+  ],
+  "screenshots": [
+    "malformed-upload.jpg",
+    "recovered-cr-upload.jpg",
+    "recovered-records.jpg"
+  ]
+}

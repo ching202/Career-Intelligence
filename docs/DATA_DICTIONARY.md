@@ -1,6 +1,6 @@
 # CSV data dictionary
 
-The input must be UTF-8 CSV (a UTF-8 BOM is accepted), with a comma delimiter and one record per job ID. All 13 columns below are required, although several cell values may be blank. Extra columns are ignored. Header whitespace/case is normalized; duplicate header names are rejected. Quote values containing commas, such as `"Seattle, WA"`.
+The input must be UTF-8 CSV (a UTF-8 BOM is accepted), with a comma delimiter and one record per job ID. LF, CRLF, and CR record separators are accepted, including a final record without a terminating newline. All 13 columns below are required, although several cell values may be blank. Extra columns are ignored. Header whitespace/case is normalized; duplicate header names are rejected. Quote values containing commas or line breaks, such as `"Seattle, WA"`; double any quotes inside a quoted field. Quoted line breaks remain part of the cell, not additional job records.
 
 | Column | Example | Rules |
 | --- | --- | --- |

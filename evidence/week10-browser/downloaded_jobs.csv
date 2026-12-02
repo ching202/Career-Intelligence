@@ -1,0 +1,4 @@
+﻿job_id,title,company,location,work_mode,experience_level,salary_min,salary_max,salary_currency,salary_period,skills,posted_date,data_source,annual_min_usd,annual_max_usd,salary_mid_usd,salary_status
+CSV-1,"Developer, ""Platform""",Café 東京,"Seattle, WA",Remote,Entry,80000,100000,USD,annual,Python;SQL,2026-12-02,Synthetic Week 10 fixture,80000.0,100000.0,90000.0,Included (USD)
+CSV-2,"Backend
+Developer",Example Research,"Seattle, WA",Hybrid,Mid,,,USD,annual,Java;SQL,,Synthetic Week 10 fixture,,,,Missing salary
